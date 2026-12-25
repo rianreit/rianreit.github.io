@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果TV_芒果TV会员_芒果TV综艺追剧_芒果TV官方</title>
+<meta name="description" content="芒果TV品牌官网，汇集独家自制综艺、热门剧集、优质纪录片与动漫内容，提供会员权益、会员权益说明与官方客户端下载入口。">
+<meta name="keywords" content="芒果TV,芒果TV会员,芒果TV综艺,芒果TV追剧,芒果TV官方">
+<meta name="theme-color" content="#1a1930">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "芒果TV",
+  "url": "https://www.mangotv.example",
+  "inLanguage": "zh-CN",
+  "description": "芒果TV官方品牌站，提供芒果TV综艺、剧集、纪录片与会员权益介绍。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "芒果TV",
+    "logo": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=200&q=70"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#e4552f;
+    --brand-2:#ff7a45;
+    --brand-deep:#b8391a;
+    --ink:#1a1930;
+    --ink-2:#3a3950;
+    --muted:#6b6a85;
+    --line:#e3e2ee;
+    --bg:#f6f5fb;
+    --card:#ffffff;
+    --accent:#3f5bd9;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(26,25,48,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink-2);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:clamp(.95rem,.35vw + .88rem,1.02rem);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  h1,h2,h3{color:var(--ink);line-height:1.35;margin:0 0 .6em}
+  h2{font-size:clamp(1.3rem,1.6vw + .9rem,1.9rem)}
+  h3{font-size:clamp(1.05rem,1vw + .8rem,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(92%,var(--maxw));margin-inline:auto}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* 顶部公告 */
+  .topbar{
+    background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+    color:#fff;font-size:.82rem;padding:.5rem 0;text-align:center;letter-spacing:.02em;
+  }
+  .topbar span{opacity:.92}
+
+  /* 头部导航 */
+  header.site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:1.3rem;letter-spacing:.02em;
+    color:var(--brand);white-space:nowrap;display:flex;align-items:center;gap:.45rem;
+  }
+  .logo-dot{
+    width:.78rem;height:.78rem;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));display:inline-block;
+    box-shadow:0 0 0 4px rgba(228,85,47,.14);
+  }
+  nav.primary{margin-left:auto}
+  nav.primary ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  nav.primary a{
+    display:block;padding:.5rem .78rem;border-radius:10px;
+    color:var(--ink-2);font-size:.94rem;font-weight:500;
+    transition:background .2s,color .2s,transform .2s;
+  }
+  nav.primary a:hover,nav.primary a:focus-visible{background:rgba(228,85,47,.1);color:var(--brand-deep);transform:translateY(-1px)}
+  nav.primary a[aria-current="true"]{color:var(--brand-deep);background:rgba(228,85,47,.12)}
+  .head-actions{display:flex;align-items:center;gap:.5rem}
+  .btn{
+    border:0;cursor:pointer;border-radius:999px;padding:.55rem 1.1rem;
+    font-size:.9rem;font-weight:600;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 18px rgba(228,85,47,.32)}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(228,85,47,.4)}
+  .btn-ghost{background:#efeef8;color:var(--ink);border:1px solid var(--line)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:#e6e5f4}
+  .btn:focus-visible{outline:3px solid rgba(63,91,217,.45);outline-offset:2px}
+  .burger{
+    display:none;background:#efeef8;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:42px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+  .burger span::before,.burger span::after{
+    content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:transform .25s;
+  }
+  .burger span::before{top:-6px}
+  .burger span::after{top:6px}
+
+  /* 首屏 */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      linear-gradient(115deg,rgba(26,25,48,.92) 8%,rgba(184,57,26,.78) 62%,rgba(228,85,47,.72)),
+      url("https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+    padding:clamp(2.6rem,6vw,4.6rem) 0;
+  }
+  .hero h1{font-size:clamp(1.7rem,3.4vw + .8rem,2.9rem);color:#fff;margin-bottom:.5em;letter-spacing:.01em}
+  .hero h1 em{font-style:normal;color:#ffd0b5}
+  .hero p.lead{font-size:clamp(1rem,.6vw + .9rem,1.12rem);color:rgba(255,255,255,.9);max-width:34em}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+  .hero-tags li{
+    font-size:.82rem;padding:.28rem .8rem;border-radius:999px;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+    border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{color:#fff;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85;margin-bottom:.8rem}
+  .hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+  .hero-card li{display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:rgba(255,255,255,.92)}
+  .tick{
+    flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;
+    background:rgba(255,208,181,.28);color:#ffd0b5;font-size:.75rem;
+    display:flex;align-items:center;justify-content:center;margin-top:.15rem;
+  }
+
+  /* 通用 section */
+  section{padding:clamp(2.2rem,5vw,4rem) 0}
+  .sec-head{max-width:52em;margin-bottom:1.8rem}
+  .sec-head .kicker{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+    color:var(--brand-deep);background:rgba(228,85,47,.1);
+    padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;
+  }
+  .sec-head p{color:var(--muted)}
+
+  /* 搜索/筛选 */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:.85rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+  }
+  .filter-bar input[type="search"]{
+    flex:1 1 200px;min-width:0;padding:.6rem .9rem;border-radius:10px;
+    border:1px solid var(--line);background:#fbfaff;color:var(--ink);font-size:.94rem;
+  }
+  .filter-bar input[type="search"]:focus{outline:2px solid rgba(63,91,217,.5);border-color:transparent}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    cursor:pointer;border:1px solid var(--line);background:#fbfaff;color:var(--ink-2);
+    border-radius:999px;padding:.38rem .9rem;font-size:.86rem;font-weight:500;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .result-note{font-size:.86rem;color:var(--muted);margin:0 0 1.2rem}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.2rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 40px rgba(26,25,48,.14);border-color:#d8d6ea}
+  .card-thumb{position:relative;aspect-ratio:16/10;background:#ddd}
+  .card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .card-thumb img{transform:scale(1.05)}
+  .badge{
+    position:absolute;left:.7rem;top:.7rem;font-size:.75rem;font-weight:700;
+    background:rgba(26,25,48,.82);color:#fff;padding:.22rem .62rem;border-radius:999px;
+    backdrop-filter:blur(4px);
+  }
+  .badge.hot{background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+  .card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+  .card-body h3{margin-bottom:.4em}
+  .card-body p{font-size:.9rem;color:var(--muted);margin-bottom:1em}
+  .card-meta{
+    margin-top:auto;display:flex;align-items:center;gap:.6rem;
+    font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.75rem;
+  }
+  .like-btn{
+    margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;
+    border:1px solid var(--line);background:#fbfaff;color:var(--ink-2);
+    border-radius:999px;padding:.3rem .7rem;font-size:.82rem;font-weight:600;transition:all .2s;
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .like-btn[aria-pressed="true"]{background:rgba(228,85,47,.12);border-color:var(--brand);color:var(--brand-deep)}
+  .fav-btn{
+    cursor:pointer;border:0;background:none;font-size:1rem;color:#c9c8dc;line-height:1;
+    transition:transform .2s,color .2s;
+  }
+  .fav-btn:hover{transform:scale(1.2);color:var(--brand)}
+  .fav-btn[aria-pressed="true"]{color:#e4b500}
+
+  /* 会员权益 */
+  .benefits{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+  .benefit{
+    padding:1.4rem;border-radius:var(--radius);background:linear-gradient(180deg,#fbfaff,#f2f1fa);
+    border:1px solid var(--line);transition:transform .25s,box-shadow .25s;
+  }
+  .benefit:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .benefit .ico{
+    width:2.6rem;height:2.6rem;border-radius:12px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.15rem;font-weight:800;
+    margin-bottom:.9rem;
+  }
+  .benefit h3{margin-bottom:.35em;font-size:1.05rem}
+  .benefit p{font-size:.9rem;color:var(--muted);margin:0}
+
+  /* 资讯列表 */
+  .news-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+  .news-item{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+    transition:transform .25s,border-color .25s;
+  }
+  .news-item:hover{transform:translateY(-4px);border-color:#d8d6ea}
+  .news-item time{display:block;font-size:.8rem;color:var(--brand-deep);font-weight:600;margin-bottom:.35rem}
+  .news-item h3{font-size:1.02rem;margin-bottom:.4em}
+  .news-item p{font-size:.89rem;color:var(--muted);margin:0}
+
+  /* 数据条 */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    background:var(--ink);color:#fff;border-radius:calc(var(--radius) + 6px);
+    padding:clamp(1.6rem,3vw,2.4rem);
+  }
+  .stat{text-align:center}
+  .stat b{display:block;font-size:clamp(1.5rem,2.4vw,2.1rem);color:#ffb494;letter-spacing:.01em}
+  .stat span{font-size:.85rem;color:rgba(255,255,255,.72)}
+
+  /* FAQ */
+  .faq{max-width:56em}
+  .faq details{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s,box-shadow .2s;
+  }
+  .faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+  .faq summary{
+    cursor:pointer;font-weight:600;color:var(--ink);list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .25s}
+  .faq details[open] summary::after{content:"−";transform:rotate(180deg)}
+  .faq details p{margin:.8rem 0 0;font-size:.92rem;color:var(--muted)}
+
+  /* 页脚 */
+  footer.site-foot{background:var(--ink);color:rgba(255,255,255,.76);padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+  .foot-grid h3{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.9rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+  .foot-grid a:hover,.foot-grid a:focus-visible{color:#ffb494;text-decoration:underline}
+  .foot-brand .logo{color:#ffb494;margin-bottom:.7rem}
+  .foot-brand p{font-size:.88rem;max-width:26em}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.55);
+  }
+
+  /* 工具按钮 */
+  #toTop{
+    position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:0;cursor:pointer;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+    font-size:1.05rem;box-shadow:0 8px 22px rgba(228,85,47,.38);
+    opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;z-index:70;
+  }
+  #toTop.show{opacity:1;visibility:visible;transform:none}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.25);
+    opacity:0;visibility:hidden;transition:all .3s;z-index:90;max-width:90vw;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .benefit-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .burger{display:flex}
+    nav.primary{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem;
+    }
+    nav.primary.open{display:block;box-shadow:0 14px 30px rgba(26,25,48,.12)}
+    nav.primary ul{flex-direction:column;gap:.15rem}
+    nav.primary a{padding:.7rem .9rem}
+    .head-actions .btn-ghost{display:none}
+    .grid-3,.grid-2,.news-list{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+    .hero-cta .btn{flex:1 1 100%;text-align:center}
+  }
+  @media (max-width:480px){
+    .benefit-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .card-meta{flex-wrap:wrap}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar"><span>芒果TV官方品牌站 · 独家自制综艺与热门剧集 · 会员权益与客户端下载同步开放</span></div>
+
+<header class="site-head">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="芒果TV 首页">
+      <span class="logo-dot" aria-hidden="true"></span>芒果TV
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primaryNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#content">内容推荐</a></li>
+        <li><a href="#benefits">会员权益</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <button class="btn btn-ghost" id="copyLink" type="button">复制链接</button>
+      <a class="btn btn-primary" href="#benefits">开通会员</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>芒果TV，把<em>好内容</em>做成日常</h1>
+        <p class="lead">从季播综艺到都市剧集，从治愈纪录片到国风动漫，芒果TV持续以更年轻的表达连接观众与生活。这里汇总当前热门内容、会员权益说明与官方客户端指引，帮助你在任意屏幕上找到想看的节目。</p>
+        <ul class="hero-tags">
+          <li>独家自制综艺</li>
+          <li>都市剧集</li>
+          <li>治愈纪录片</li>
+          <li>国风动漫</li>
+          <li>多端同步</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#content">看看热门内容</a>
+          <a class="btn btn-ghost" href="#news">阅读品牌资讯</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="芒果TV 内容特色">
+        <h2>为什么选择芒果TV</h2>
+        <ul>
+          <li><span class="tick" aria-hidden="true">✓</span><span>自制内容占比高，综艺与剧集排播节奏稳定，全年清晰可见。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span>会员可享内容提前看、专属花絮与多端登录能力。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span>支持电视、手机、平板与网页端，进度自动同步。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span>播放器清晰度与音轨可自由切换，弱网环境自动降码率。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 内容推荐 -->
+  <section id="content">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CONTENT</span>
+        <h2>芒果TV 本月内容推荐</h2>
+        <p>按综艺、剧集、纪录片与动漫四类整理，输入关键词可即时筛选，点击收藏标记你感兴趣的节目。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="sr-only" for="searchInput">搜索芒果TV 内容</label>
+        <input id="searchInput" type="search" placeholder="搜索节目名称或类型，如：综艺、剧集、纪录片" autocomplete="off">
+        <div class="chips" role="group" aria-label="内容类型筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="综艺" aria-pressed="false">综艺</button>
+          <button class="chip" type="button" data-cat="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" type="button" data-cat="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" type="button" data-cat="动漫" aria-pressed="false">动漫</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite">共展示 6 档内容</p>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-cat="综艺" data-title="山野厨房 第三季 慢生活 美食 户外">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="山野厨房第三季户外烹饪场景，参加者在山谷营地准备食材" loading="lazy" width="800" height="500">
+            <span class="badge hot">独家自制</span>
+          </div>
+          <div class="card-body">
+            <h3>山野厨房 第三季</h3>
+            <p>把厨房搬到山谷与海岸，用一顿饭的时间讲述人与土地的关系，本季新增素人共创环节。</p>
+            <div class="card-meta">
+              <span>综艺</span>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 山野厨房 第三季">☆</button>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">218</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="夏日来信 都市 悬疑 剧集 情感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="都市剧集夏日来信中的城市夜景与天台灯光" loading="lazy" width="800" height="500">
+            <span class="badge">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日来信</h3>
+            <p>一封迟到十年的信串起三条城市线，在通勤、加班与旧友重逢之间，重新讨论亲密的边界。</p>
+            <div class="card-meta">
+              <span>剧集</span>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 夏日来信">☆</button>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-title="山河行记 地理 纪录片 四季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="纪录片山河行记拍摄的高原山脉与晨雾风光" loading="lazy" width="800" height="500">
+            <span class="badge">4K</span>
+          </div>
+          <div class="card-body">
+            <h3>山河行记</h3>
+            <p>十二集地理纪录片，沿一条江与几道山脉展开，记录四季更替下普通人一天的时间刻度。</p>
+            <div class="card-meta">
+              <span>纪录片</span>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 山河行记">☆</button>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动漫" data-title="纸鸢少年 国风 动漫 成长">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=70" alt="国风动画纸鸢少年中的风筝与传统屋檐天空画面" loading="lazy" width="800" height="500">
+            <span class="badge hot">新番</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鸢少年</h3>
+            <p>以传统风筝手艺为线索的少年成长故事，画风清透，配乐融入民乐与电子节拍的碰撞。</p>
+            <div class="card-meta">
+              <span>动漫</span>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 纸鸢少年">☆</button>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">141</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-title="合伙人的一百种活法 职场 真人秀 观察">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="职场观察综艺合伙人的一百种活法录制现场的讨论场景" loading="lazy" width="800" height="500">
+            <span class="badge">观察室</span>
+          </div>
+          <div class="card-body">
+            <h3>合伙人的一百种活法</h3>
+            <p>创业者与职场嘉宾同台，用真实项目验证想法，观察室从沟通与决策角度拆解每一次冲突。</p>
+            <div class="card-meta">
+              <span>综艺</span>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 合伙人的一百种活法">☆</button>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="小院春秋 年代 家庭 剧集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=70" alt="年代家庭剧小院春秋中的院落与木质门廊场景" loading="lazy" width="800" height="500">
+            <span class="badge">会员抢先</span>
+          </div>
+          <div class="card-body">
+            <h3>小院春秋</h3>
+            <p>一座院子、三代人、四十年，把生活里的琐碎与体面讲得克制又动人，适合一家人一起看。</p>
+            <div class="card-meta">
+              <span>剧集</span>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏 小院春秋">☆</button>
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="count">189</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员权益 -->
+  <section class="benefits" id="benefits">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">MEMBERSHIP</span>
+        <h2>芒果TV 会员权益说明</h2>
+        <p>会员不只是去掉片前等待，更是获得更完整的内容视角：提前看、看完整、看得舒服。</p>
+      </div>
+
+      <div class="benefit-grid">
+        <div class="benefit">
+          <div class="ico" aria-hidden="true">先</div>
+          <h3>内容抢先看</h3>
+          <p>热门综艺与重点剧集支持会员提前解锁正片与加更，追更节奏更连贯。</p>
+        </div>
+        <div class="benefit">
+          <div class="ico" aria-hidden="true">全</div>
+          <h3>完整版与花絮</h3>
+          <p>正片之外的未播片段、幕后特辑、导演解读统一收纳，补全节目完整表达。</p>
+        </div>
+        <div class="benefit">
+          <div class="ico" aria-hidden="true">清</div>
+          <h3>高清与音轨切换</h3>
+          <p>支持更高清晰度与多音轨选择，弱网环境下自动匹配流畅码率。</p>
+        </div>
+        <div class="benefit">
+          <div class="ico" aria-hidden="true">端</div>
+          <h3>多端同步</h3>
+          <p>手机、平板、电视与网页端登录，观看进度与收藏列表保持一致。</p>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:1.8rem">
+        <div class="stat"><b>120+</b><span>年度自制内容</span></div>
+        <div class="stat"><b>4 端</b><span>同步播放支持</span></div>
+        <div class="stat"><b>24h</b><span>会员客服响应</span></div>
+        <div class="stat"><b>99.9%</b><span>播放服务可用性</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">NEWS</span>
+        <h2>芒果TV 品牌资讯与动态</h2>
+        <p>内容排播、技术升级与线下活动的最新消息，帮助你了解芒果TV 的持续变化。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>跨年季节目单公布</h3>
+          <p>芒果TV 公布跨年季排播计划，综艺、剧集与直播晚会三条线并行，会员可提前三天解锁相关预热内容。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-11">2026 年 12 月 11 日</time>
+          <h3>播放器清晰度策略升级</h3>
+          <p>新版播放器上线自适应清晰度算法，在同等带宽下平均加载时间缩短约两成，切换清晰度不再打断播放。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-04">2026 年 12 月 4 日</time>
+          <h3>纪录片创作者计划启动</h3>
+          <p>面向独立影像团队开放提案通道，入选项目将获得制作与分发支持，主题聚焦城市日常与手艺人。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-27">2026 年 11 月 27 日</time>
+          <h3>会员账号安全加固</h3>
+          <p>芒果TV 会员中心新增登录设备管理与异常登录提醒，用户可自主下线非本人设备，保障账号权益。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于芒果TV 的常见问题</h2>
+        <p>整理观众最常问到的几个问题，点击标题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>芒果TV 会员可以在几台设备上使用？</summary>
+          <p>同一会员账号支持多端登录，手机、平板、电视与网页端之间可同步观看进度；同时在播放的设备数量以会员中心页面显示为准，登录设备可在会员中心随时管理。</p>
+        </details>
+        <details>
+          <summary>芒果TV 综艺的更新节奏是怎样的？</summary>
+          <p>季播综艺通常按周更新正片，会员可提前观看下一期，节目期间的未播片段与幕后特辑会集中发布在对应节目页，便于一次看完。</p>
+        </details>
+        <details>
+          <summary>如何下载芒果TV 官方客户端？</summary>
+          <p>请通过官网入口或正规应用商店获取客户端，安装后登录账号即可使用；官方客户端支持推送提醒，节目上线时会第一时间通知。</p>
+        </details>
+        <details>
+          <summary>播放卡顿或画质异常怎么办？</summary>
+          <p>建议先检查网络带宽，再于播放器内手动调整清晰度；若仍异常，可退出后重新进入，或清理客户端缓存。多数卡顿由本地网络波动引起。</p>
+        </details>
+        <details>
+          <summary>芒果TV 的内容适合全家一起观看吗？</summary>
+          <p>平台内容按题材分类并标注适龄提示，纪录片与家庭剧集提供更温和的观看体验，家长可在设置中开启青少年模式进行内容范围管理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-dot" aria-hidden="true"></span>芒果TV</div>
+        <p>芒果TV 以自制内容为核心，覆盖综艺、剧集、纪录片与动漫，为不同屏幕前的观众提供稳定、清晰、完整的观看体验。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#content">热门综艺</a></li>
+          <li><a href="#content">都市剧集</a></li>
+          <li><a href="#content">纪录片</a></li>
+          <li><a href="#content">国风动漫</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>会员服务</h3>
+        <ul>
+          <li><a href="#benefits">会员权益</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">账号安全</a></li>
+          <li><a href="#news">客户端下载</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于品牌</h3>
+        <ul>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">创作者计划</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 芒果TV 品牌站 · 内容信息以官方发布为准</span>
+      <span>关键词：芒果TV 综艺 剧集 会员</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primaryNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与分类筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var note = document.getElementById('resultNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okText = !q || text.indexOf(q) !== -1;
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    note.textContent = shown
+      ? '共展示 ' + shown + ' 档内容' + (q ? '（关键词：' + input.value.trim() + '）' : '')
+      : '没有找到匹配内容，试试“综艺”“剧集”或“纪录片”';
+  }
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = btn.querySelector('.count');
+      var val = parseInt(num.textContent, 10);
+      if (pressed){ btn.setAttribute('aria-pressed','false'); num.textContent = val - 1; }
+      else { btn.setAttribute('aria-pressed','true'); num.textContent = val + 1; }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆' : '★';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给朋友');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var sections = ['content','benefits','news','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.primary a'));
+  if ('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
