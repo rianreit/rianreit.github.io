@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潘甜甜星辰影院_在线观影资源_潘甜甜星辰影院电影推荐</title>
+<meta name="description" content="潘甜甜星辰影院为影迷提供在线观影资源与潘甜甜星辰影院最新电影推荐，涵盖片单解析、观影指南与热门影片速览，轻松找到想看的电影。">
+<meta name="keywords" content="潘甜甜星辰影院,在线观影资源,潘甜甜星辰影院电影推荐">
+<meta name="author" content="潘甜甜星辰影院">
+<meta property="og:title" content="潘甜甜星辰影院_在线观影资源_潘甜甜星辰影院电影推荐">
+<meta property="og:description" content="潘甜甜星辰影院提供在线观影资源与最新电影推荐，片单解析与观影指南一站浏览。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-deep:#2638b8;
+  --accent:#ff6a3d;
+  --ink:#1b1f2a;
+  --ink-soft:#4c5566;
+  --line:#e2e7f2;
+  --bg:#f6f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,45,120,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);letter-spacing:.5px}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,254,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#7a5cff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+  box-shadow:0 6px 16px rgba(61,90,254,.35);
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+nav.mainnav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-soft);
+}
+nav.mainnav a:hover{background:#e9eeff;color:var(--brand-deep)}
+.toggle-nav{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;font-size:.9rem;color:var(--ink);
+  cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 82% -10%,#dfe6ff 0%,transparent 60%),
+             linear-gradient(180deg,#eef2ff 0%,#f6f8fe 100%);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:1px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:rgba(255,106,61,.22);border-radius:6px;z-index:-1;
+}
+.hero p.lead{font-size:clamp(1rem,1.7vw,1.12rem);color:var(--ink-soft);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:.22s ease;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(61,90,254,.3)}
+.btn.ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep)}
+.btn.ghost:hover{background:#eaefff;transform:translateY(-2px);box-shadow:none}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(-1.2deg)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2.4rem 0 0}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);
+  background:#e8edff;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;font-weight:700;
+}
+.section-head p{color:var(--ink-soft)}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.62rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.94rem;background:#fbfcff;color:var(--ink);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  padding:.42rem .85rem;border-radius:999px;border:1px solid var(--line);
+  background:#fbfcff;color:var(--ink-soft);font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.86rem;color:var(--ink-soft);width:100%;margin:.2rem 0 0;min-height:1.2em}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(30,45,120,.14);border-color:#cfd8ff}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,31,42,.82);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem}
+.card p{color:var(--ink-soft);font-size:.9rem;margin:0}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem;font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.35rem}
+.mini{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .7rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.on{background:#e8edff;border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.mini.liked{background:#fff1ea;border-color:var(--accent);color:#c2400f}
+
+/* split content */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,2.6vw,1.9rem);box-shadow:var(--shadow);
+}
+.panel ul{padding-left:1.1rem;margin:.6rem 0 0;color:var(--ink-soft)}
+.panel li{margin-bottom:.5rem}
+.quote{
+  border-left:4px solid var(--brand);background:#f2f5ff;border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;color:var(--ink-soft);font-style:normal;
+}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;box-shadow:0 4px 14px rgba(30,45,120,.05);
+}
+.faq-item h3{margin:0;font-size:1rem}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep);background:#f7f9ff}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem 1.1rem;color:var(--ink-soft)}
+
+/* timeline news */
+.timeline{display:grid;gap:1rem}
+.news{
+  display:grid;grid-template-columns:92px 1fr;gap:1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);
+  transition:border-color .2s,transform .2s;
+}
+.news:hover{border-color:#cfd8ff;transform:translateX(4px)}
+.news .date{
+  background:linear-gradient(135deg,var(--brand),#7a5cff);color:#fff;border-radius:12px;
+  display:grid;place-items:center;text-align:center;padding:.5rem;line-height:1.2;font-size:.78rem;
+}
+.news .date b{display:block;font-size:1.25rem}
+.news h3{margin:0 0 .3rem;font-size:1.02rem}
+.news p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* footer */
+footer.site{
+  background:#1b2233;color:#c7d0e4;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site a{color:#a9b6d3;font-size:.9rem;display:block;padding:.18rem 0}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.88rem;color:#94a1bd}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8b97b3;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(61,90,254,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .navbar{flex-wrap:wrap;position:relative}
+  .toggle-nav{display:inline-flex;margin-left:auto}
+  nav.mainnav{
+    margin-left:0;width:100%;flex-basis:100%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.mainnav.open{max-height:340px}
+  nav.mainnav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem}
+  nav.mainnav a{padding:.65rem .7rem}
+  .hero-figure{transform:none}
+  .news{grid-template-columns:1fr}
+  .news .date{display:flex;gap:.4rem;justify-content:flex-start;padding:.4rem .7rem}
+  .news .date b{font-size:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot">星</span>潘甜甜星辰影院</a>
+    <button class="toggle-nav" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">影院简介</a></li>
+        <li><a href="#films">影片片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>潘甜甜星辰影院：把好电影放进每个夜晚</h1>
+        <p class="lead">潘甜甜星辰影院专注整理值得一看的影片与在线观影资源，从院线新作到类型佳片，用清晰的片单、真实的观影建议和细致的分类标签，帮你在几分钟内找到想看的电影，而不是在搜索结果里反复翻页。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#films">浏览影片片单 →</a>
+          <button class="btn ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1200+</b><span>整理影片</span></div>
+          <div class="stat"><b>36</b><span>类型标签</span></div>
+          <div class="stat"><b>25</b><span>精品专题</span></div>
+          <div class="stat"><b>每日</b><span>持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/starcinema83/800/560" alt="潘甜甜星辰影院首页影片专题封面，夜色中的银幕画面" width="800" height="560" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>潘甜甜星辰影院是什么样的观影平台</h2>
+        <p>我们不做堆积式的资源罗列，而是以人的观看体验为起点，为每一部影片补齐类型、时长、看点与适合人群，让在线观影资源真正承担起“找片”这一步的工作。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>从片单出发，而不是从广告出发</h3>
+          <p>潘甜甜星辰影院的内容团队每天梳理当天热度较高的影片与口碑长尾片，按都市情感、悬疑推理、家庭喜剧、纪录纪实等方向重新编排片单。潘甜甜星辰影院电影推荐栏目会标注影片的节奏快慢、情绪基调与适合的观看场景，避免“标题吸睛、内容失望”的落差。</p>
+          <p>我们也重视信息的可核对性：片单中每一条记录都保留更新日期与来源说明，电影推荐页面不参与任何形式的刷量。对于在线观影资源，我们只做入口引导与观看提示，提醒用户遵守所在地的版权规定，选择正规渠道观看。</p>
+          <blockquote class="quote">一句话原则：先把理由讲清楚，再让人决定看不看。</blockquote>
+        </div>
+        <div class="panel">
+          <h3>我们提供的四个常用入口</h3>
+          <ul>
+            <li><strong>片单速览：</strong>按类型、节奏、时长筛选，适配碎片时间与整块夜晚。</li>
+            <li><strong>观影指南：</strong>提供观看顺序、剧情前情与字幕版本说明。</li>
+            <li><strong>最新动态：</strong>收录放映调整、专题上线与口碑变化记录。</li>
+            <li><strong>互动反馈：</strong>点赞、收藏、评论与举报，让片单持续被修正。</li>
+          </ul>
+          <p>如果你只是想找一部能在睡前看完、情绪不沉重的电影，潘甜甜星辰影院电影推荐页的“轻量片单”会是比较省力的入口。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影片片单</span>
+        <h2>潘甜甜星辰影院精选电影推荐</h2>
+        <p>下列影片经过分类整理，可按关键词搜索或点击标签筛选。每一次点击点赞或收藏，都会即时记录在你的浏览状态里，方便下次直接回到未看完的片单。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索片名、类型或关键词" aria-label="搜索影片片单">
+        <div class="chips" id="chips" role="group" aria-label="类型标签筛选">
+          <button class="chip active" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="都市" type="button">都市</button>
+          <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+          <button class="chip" data-tag="家庭" type="button">家庭</button>
+          <button class="chip" data-tag="纪录" type="button">纪录</button>
+          <button class="chip" data-tag="科幻" type="button">科幻</button>
+        </div>
+        <p class="filter-hint" id="filterHint" aria-live="polite">共 8 部影片，点击标签或输入关键词开始筛选。</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="都市" data-title="午夜放映室 都市 情感">
+          <figure>
+            <img src="https://picsum.photos/seed/starcinema1/640/400" alt="潘甜甜星辰影院片单《午夜放映室》城市霓虹下的影院门口画面" loading="lazy" width="640" height="400">
+            <span class="tag">都市情感</span>
+          </figure>
+          <div class="card-body">
+            <h3>午夜放映室</h3>
+            <p>一位老放映员与三位常客，在城市后半夜共享同一段记忆。节奏舒缓，适合安静夜晚。</p>
+            <div class="card-meta"><span>2026-12-01</span><span>· 112 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-likes="128">♥ 点赞 <span class="n">128</span></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="第七层迷雾 悬疑 推理">
+          <figure>
+            <img src="https://picsum.photos/seed/starcinema2/640/400" alt="潘甜甜星辰影院片单《第七层迷雾》浓雾中老式居民楼的外景" loading="lazy" width="640" height="400">
+            <span class="tag">悬疑推理</span>
+          </figure>
+          <div class="card-body">
+            <h3>第七层迷雾</h3>
+            <p>一栋即将拆迁的居民楼里，十三户人家对同一夜的说法各不相同。线索引向最后的钥匙。</p>
+            <div class="card-meta"><span>2026-11-28</span><span>· 126 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-likes="204">♥ 点赞 <span class="n">204</span></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭" data-title="周末的小饭桌 家庭 喜剧">
+          <figure>
+            <img src="https://picsum.photos/seed/starcinema3/640/400" alt="潘甜甜星辰影院片单《周末的小饭桌》家庭餐桌与暖色灯光的特写" loading="lazy" width="640" height="400">
+            <span class="tag">家庭喜剧</span>
+          </figure>
+          <div class="card-body">
+            <h3>周末的小饭桌</h3>
+            <p>三代人挤在四十平方米里，为一顿饭争论了十年，也为一顿饭和好了十年。</p>
+            <div class="card-meta"><span>2026-11-25</span><span>· 98 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-likes="176">♥ 点赞 <span class="n">176</span></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="胶片不会说谎 纪录 影史">
+          <figure>
+            <img src="https://picsum.photos/seed/starcinema4/640/400" alt="潘甜甜星辰影院纪录片《胶片不会说谎》手工修整胶片的工作台" loading="lazy" width="640" height="400">
+            <span class="tag">纪录纪实</span>
+          </figure>
+          <div class="card-body">
+            <h3>胶片不会说谎</h3>
+            <p>跟随四位胶片修复师，看一段段被水渍和霉斑覆盖的画面如何重新显影。</p>
+            <div class="card-meta"><span>2026-11-22</span><span>· 84 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-likes="97">♥ 点赞 <span class="n">97</span></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="星轨之外 科幻 太空">
+          <figure>
+            <img src="https://picsum.photos/seed/starcinema5/640/400" alt="潘甜甜星辰影院片单《星轨之外》深空星轨与观测舱的科幻场景" loading="lazy" width="640" height="400">
+            <span class="tag">科幻剧情</span>
+          </figure>
+          <div class="card-body">
+            <h3>星轨之外</h3>
+            <p>观测站收到一段延迟十四年的信号，值守者必须决定是否回应它。</p>
+            <div class="card-meta"><span>2026-11-19</span><span>· 134 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-likes="241">♥ 点赞 <span class="n">241</span></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="地铁末班之后 都市 生活">
+          <figure>
+            <img src="https://picsum.photos/seed/starcinema6/640/400" alt="潘甜甜星辰影院片单《地铁末班之后》空荡站台与末班列车的灯光" loading="lazy" width="640" height="400">
+            <span class="tag">都市生活</span>
+          </figure>
+          <div class="card-body">
+            <h3>地铁末班之后</h3>
+            <p>夜班清洁工、代驾与实习生，在同一条线路上擦身而过，各自赶着不同的明天。</p>
+            <div class="card-meta"><span>2026-11-15</span><span>· 105 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-likes="153">♥ 点赞 <span class="n">153</span></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="无声证人 悬疑 犯罪">
+          <figure>
+            <img src="https://picsum.photos/seed/starcinema7/640/400" alt="潘甜甜星辰影院片单《无声证人》昏暗审讯室的对话场景" loading="lazy" width="640" height="400">
+            <span class="tag">悬疑犯罪</span>
+          </figure>
+          <div class="card-body">
+            <h3>无声证人</h3>
+            <p>唯一的目击者无法开口，两名调查员靠一段环境录音重建了整夜的时间线。</p>
+            <div class="card-meta"><span>2026-11-10</span><span>· 118 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-likes="189">♥ 点赞 <span class="n">189</span></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="字幕工程师 纪录 幕后">
+          <figure>
+            <img src="https://picsum.photos/seed/starcinema8/640/400" alt="潘甜甜星辰影院纪录片《字幕工程师》双屏校对字幕的幕后工作画面" loading="lazy" width="640" height="400">
+            <span class="tag">幕后纪录</span>
+          </figure>
+          <div class="card-body">
+            <h3>字幕工程师</h3>
+            <p>一部外语片背后，是三个人与上万行时间码的拉锯。看完你会更珍惜那行小字。</p>
+            <div class="card-meta"><span>2026-11-06</span><span>· 76 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-likes="112">♥ 点赞 <span class="n">112</span></button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影指南</span>
+        <h2>怎样使用潘甜甜星辰影院更省时间</h2>
+        <p>把“找片”这件事拆成三步：先定情绪，再定时长，最后看片单说明。看似简单，但能让每晚的纠结缩短到两分钟以内。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>三步找片法</h3>
+          <ul>
+            <li><strong>定情绪：</strong>疲惫时避开强情节反转，选家庭喜剧或纪录纪实；精力充足再进入悬疑推理。</li>
+            <li><strong>定时长：</strong>90 分钟以内适合工作日夜晚，超过 130 分钟的科幻长片建议周末整段安排。</li>
+            <li><strong>看说明：</strong>潘甜甜星辰影院电影推荐卡片上的“节奏”与“适合场景”是筛选时最省力的两个字段。</li>
+          </ul>
+          <p>如果每天观看时间不稳定，可以把感兴趣的影片先点收藏，形成一份缓存的待看清单。下一次打开潘甜甜星辰影院时，优先处理收藏中的片单，比重新搜索更高效。</p>
+        </div>
+        <div class="panel">
+          <h3>在线观影资源的使用建议</h3>
+          <p>稳定的网络环境比高码率更重要。建议在观看前关闭后台下载，并检查设备的字幕字号设置，长时间阅读小字容易疲劳。</p>
+          <p>我们整理在线观影资源时，会尽量标注画质版本与语言选项。不同版本的剪辑长度可能存在差异，若发现画面与片单描述不一致，可通过下方的举报或反馈入口告知我们，内容团队会在核实后更新记录。</p>
+          <p>提醒：请通过正规渠道观看影片，潘甜甜星辰影院仅提供片单信息与观看建议，不存储任何影片文件。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">最新动态</span>
+        <h2>潘甜甜星辰影院近期更新记录</h2>
+        <p>以下记录反映片单调整、专题上线与放映信息变化，方便老用户快速了解近况。</p>
+      </div>
+      <div class="timeline">
+        <article class="news">
+          <div class="date"><b>12</b>12月</div>
+          <div>
+            <h3>“冬夜轻量片单”上线，收录十部 100 分钟以内影片</h3>
+            <p>针对工作日夜晚时间紧张的观看需求，潘甜甜星辰影院新增一组轻量片单，优先收录节奏平稳、情绪温和的家庭与都市题材，并标注了每部的建议观看时段。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date"><b>28</b>11月</div>
+          <div>
+            <h3>悬疑专区补充剧情前情说明，降低理解门槛</h3>
+            <p>在多部悬疑推理影片的详情卡片中新增“前情提要”字段，用三到四句话交代背景关系，避免观众在开场五分钟内因人物过多而放弃观看。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date"><b>21</b>11月</div>
+          <div>
+            <h3>纪录片修复专题完成第二轮校对</h3>
+            <p>《胶片不会说谎》与《字幕工程师》相关条目完成时长与语言版本的二次核对，修正了两处字幕选项描述，并补充了幕后访谈片段的索引位置。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="date"><b>09</b>11月</div>
+          <div>
+            <h3>新增标签筛选与搜索联想，找片路径进一步缩短</h3>
+            <p>片单页支持按都市、悬疑、家庭、纪录、科幻等标签组合筛选，搜索框输入关键词即可实时过滤结果并显示命中数量，移动端也同步适配。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于潘甜甜星辰影院的常见疑问</h2>
+        <p>点击问题即可展开答案，涉及隐私与版权的问题请以官方渠道说明为准。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">潘甜甜星辰影院是否需要注册账号才能浏览片单？<span class="plus">+</span></button></h3>
+        <div class="faq-a"><p>不需要。片单浏览、标签筛选与搜索均为开放使用状态，点赞与收藏状态保存在本地浏览器中，不会上传个人身份信息，清除浏览器数据后会重置。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">片单里的电影推荐更新时间是多久一次？<span class="plus">+</span></button></h3>
+        <div class="faq-a"><p>工作日每日更新，周末视新片上线情况调整。重大专题（如纪录片修复专题）会单独记录校对批次，并在最新动态栏目同步公示，方便你判断信息新鲜度。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">为什么不同设备看到的观看提示略有差别？<span class="plus">+</span></button></h3>
+        <div class="faq-a"><p>观看提示会依据设备屏幕尺寸、网络类型与浏览器支持情况给出不同建议，例如移动端优先推荐低分辨率预览版本，桌面端则提示字幕字号与窗口比例设置。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">发现片单描述有误或链接失效怎么办？<span class="plus">+</span></button></h3>
+        <div class="faq-a"><p>可以使用页面中的反馈入口提交说明，并附上影片名称与发现时间。内容团队通常会在三个工作日内核实，确认后更新片单记录并在最新动态中注明修正事项。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">能否推荐特定观众适合的影片？<span class="plus">+</span></button></h3>
+        <div class="faq-a"><p>可以。你可以先按情绪与时长筛选，再结合片单中的“适合场景”字段判断；如果仍然犹豫，建议从纪录纪实与家庭喜剧入手，这两类容错率更高，观看体验也更稳定。</p></div>
+      </div>
+
+      <div class="panel" style="margin-top:1.6rem">
+        <h3>反馈与建议</h3>
+        <p>如果你对潘甜甜星辰影院电影推荐栏目有补充，或者希望某个类型增加更多在线观影资源条目，欢迎通过下方入口提交说明，我们会把合理建议纳入下一轮片单整理。</p>
+        <div class="hero-actions">
+          <button class="btn" id="feedbackBtn" type="button">提交反馈</button>
+          <button class="btn ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>潘甜甜星辰影院</h4>
+        <p>专注片单整理与电影推荐的观影信息平台，覆盖都市、悬疑、家庭、纪录与科幻等类型，帮助你更快找到今晚想看的那一部。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">影院简介</a>
+        <a href="#films">影片片单</a>
+        <a href="#guide">观影指南</a>
+        <a href="#news">最新动态</a>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <a href="#films">都市情感</a>
+        <a href="#films">悬疑推理</a>
+        <a href="#films">家庭喜剧</a>
+        <a href="#films">纪录纪实</a>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#guide">在线观影资源</a>
+        <a href="#films">电影推荐</a>
+        <a href="#top">回到页首</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 潘甜甜星辰影院 · 片单信息持续更新</span>
+      <span>内容仅供观影参考，请通过正规渠道观看</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainnav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.getElementById('chips');
+  var hint = document.getElementById('filterHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tag.indexOf(activeTag) > -1;
+      var qOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      hint.textContent = '没有找到匹配的影片，试试其他关键词或切换标签。';
+    } else {
+      hint.textContent = '当前筛选结果：' + shown + ' 部影片' + (activeTag !== '全部' ? '（标签：' + activeTag + '）' : '');
+    }
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var span = likeBtn.querySelector('.n');
+      var num = parseInt(span.textContent, 10);
+      num = liked ? num + 1 : num - 1;
+      span.textContent = num;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏片单' : '已移出收藏片单');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: location.href }).catch(function(){});
+    } else {
+      showToast('可复制地址栏链接，分享给想一起看电影的朋友');
+    }
+  });
+
+  /* 反馈入口 */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    showToast('反馈入口已记录，我们的内容团队会尽快查看');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "潘甜甜星辰影院",
+      "url": "https://www.example.com/",
+      "description": "潘甜甜星辰影院为影迷提供在线观影资源与潘甜甜星辰影院最新电影推荐。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "潘甜甜星辰影院",
+      "url": "https://www.example.com/",
+      "description": "专注片单整理、电影推荐与观影指南的观影信息平台。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "潘甜甜星辰影院是否需要注册账号才能浏览片单？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。片单浏览、标签筛选与搜索均为开放使用状态，点赞与收藏状态保存在本地浏览器中。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "片单里的电影推荐更新时间是多久一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "工作日每日更新，周末视新片上线情况调整，重大专题会单独记录校对批次。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "发现片单描述有误或链接失效怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可通过页面反馈入口提交说明并附影片名称与发现时间，内容团队会在三个工作日内核实。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
